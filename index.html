@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body>
+    <header id="header" class="header">
+        <div class="container">
+            <img src="img/logo.png" alt="logo" class="logo" />
+            <div class="wrapper">
+                <div class="offer">
+                    <h1 class="title" id="title">С помощью нас </br>
+                        вы сможете создать то, о чем</h1>
+                    <span class="title__span">желаете!</span>
+                    <p class="offer__text">Наши возможности + опыт позволят Вам
+                        достичь огрмного успеха. Мы верим в вас! И знаем это на
+                        все 100%. Вас не остановить!</p>
+                    <a href="#" class="btn">Узнать больше...</a>
+                </div>
+                <img src="img/header-img.png" alt="picture" class="desktop" />
+            </div>
+        </div>
+    </header>
+
+    <section class="expect" id="expect">
+        <div class="container">
+            <h2 class="necessity__title animate__animated animate__backInRight">Что Вам необходимо?</h2>
+            <div class="flex-cards">
+                <div class="card">
+                    <div class="card__icon">
+                        <img src="img/f3.png" alt="icon">
+                    </div>
+                    <h3 class="card__title">Первый блок</h3>
+                    <p class="card__text">Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </div>
+                <div class="card">
+                    <div class="card__icon">
+                        <img src="img/f4.png" alt="icon">
+                    </div>
+                    <h3 class="card__title">Второй блок</h3>
+                    <p class="card__text">Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </div>
+                <div class="card">
+                    <div class="card__icon">
+                        <img src="img/f5.png" alt="icon">
+                    </div>
+                    <h3 class="card__title">Третий блок</h3>
+                    <p class="card__text">Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="form">
+        <div class="container">
+            <div class="f_block">
+                <h2 style="text-align:center; margin-bottom: 30px;">Форма заказа продукта или услуги</h2>
+                
+                <form id="productForm" novalidate>
+                    <div class="888>
+                        <label for="prodName">Ваше имя <span style="color:red">*</span></label>
+                        <input type="text" id="prodName" class="Nacho" required>
+                        <span id="nameError" class="error"></span>
+                    </div>
+
+                    <div class="S_888">
+                        <label for="prodEmail">Ваша почта <span style="color:red">*</span></label>
+                        <input type="email" id="prodEmail" class="Nacho" required>
+                        <span id="emailError" class="error"></span>
+                    </div>
+
+                    <div class="S_888">
+                        <label for="prodService">Выберите услугу <span style="color:red">*</span></label>
+                        <select id="prodService" class="Nacho" required>
+                            <option value="">-- Выберите услугу --</option>
+                            <option value="site">Создание сайта</option>
+                            <option value="design">Дизайн</option>
+                            <option value="marketing">Маркетинг</option>
+                            <option value="consult">Консультация</option>
+                        </select>
+                        <span id="serviceError" class="error"></span>
+                    </div>
+
+                    <div class="S_888">
+                        <label for="prodBudget"> Бюджет (руб)</label>
+                        <input type="number" id="prodBudget" class="Nacho">
+                        <span id="budgetError" class="error"></span>
+                    </div>
+
+                    <button type="submit" class="s_999">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <section class="callback" id="callback">
+        <div class="container">
+            <div class="callback__form-wrapper">
+                <h2 class="callback__title animate__animated animate__backInLeft">Форма заказа обратного звонка</h2>
+                <form action="#" method="post" class="callback-form">
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Имя">
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-control" placeholder="Ваш телефон">
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-control" placeholder="Телефон">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control" placeholder="Контактная информация?">
+                    </div>
+                    <button type="submit" class="btn-submit">Отправить вопрос</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <p class="footer__text">© Все права защищены сайт заведующего</p>
+        </div>
+    </footer>
+</body>
+</html>
